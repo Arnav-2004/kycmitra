@@ -1,0 +1,90 @@
+[
+  {
+    "id": "hdfc-festive",
+    "bank": "HDFC Bank",
+    "title": "Festive Bonanza on Credit Cards",
+    "description": "Up to 10% instant discount on partner merchants during the festive season.",
+    "discount": "Up to 10%",
+    "eligibility": ["Valid KYC", "Active HDFC Credit/Debit Card"],
+    "expiresOn": "2025-12-31T18:29:59.000Z",
+    "logo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAb1BMVEX////sHCQAS43rLy/qAADsFh/2t7jsGiLrFhb2ra/zlZj//Pz8/f1GYp0ARYr+9vb86OnsNDjsABT2srP1nJ2nt8wVQ4sqTY+7yNjzkJPzio1LXZwLPIgARIrrHx/729xVZKC6xtfrAAv1paewv9MvV/+aAAACFklEQVR4nO3d3VIaQRCAURJEQlQMMTGg4g/6/s+Ye8FJTU8z7Mbz3XfXnCpu2FqYyUSSJEmSJEmSJGkEbb6ndXfxbvfFXd7yTVg4PctrT5i4exoXzr4kNT8gnGctnxESZkTYFCFhSoRNERKmRNgUIWFKhE0REqZE2BQhYUqETRFGhbOfNR0QVs0XT3Ic4Wy6qumAsGq+fJSjCM/Or6vaW143fn52AmF4baSTCN9/7o7ZBWEwwn4RRiPsF2E0wn4RRiPsF2E0wn4RRiPsF2E0wn4RRiPsF2E0wo+7fPtd29vluIT3D7d1PdyPTHi1/VrX9mpswmWlcElISEhISEhISEj4kbDwguSAhPO48LH0RwY3XYU3paM8hoU3hRZPpcls4eRpUTpMWBgvXTi4CAmHHyHh8CMkHH6EhMOPkLBXvwptOn8D3pQOExb+/08xPsGzNkJCQkJCQkJCQsKRC7fLukb39uXz7Z+6bp9HJly/rOt6WY9LmB1hNMJ+EUYj7BdhNMJ+EUYj7BdhNMJ+EUYj7BdhNMJ+EUYj7BdhtM8uTAT8u1MIFz+q2lteN77oL5zvSm8L7td4a/Wu8HPWY93gMZ/VdEBYNV+60MQtLIQpETZFSJgSYVOEhCkRNkVImBJhU4SEKRE2RUiYEmFThEXhPKtDwqwahKvdt6wOCNN271Zh4SKv1z3ha+L2sFCSJEmSJEmSJA2ov6GbxIu1axTLAAAAAElFTkSuQmCC",
+    "ctaUrl": "https://www.hdfcbank.com/"
+  },
+  {
+    "id": "sbi-dhamaka",
+    "bank": "SBI",
+    "title": "Big Festive Dhamaka",
+    "description": "Assured cashback on EMI purchases with select partners.",
+    "cashBack": "Up to ₹5,000",
+    "eligibility": ["Valid KYC", "SBI Card/Account"],
+    "expiresOn": "2025-11-30T18:29:59.000Z",
+    "logo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAJFBMVEX////M7P+myvBmzMwzmcwAmcyZzMzq6uozzMz4+Pjx8fGZzP+zP07DAAAAxUlEQVR4AXyRqw7CMBRAT1lCAmoCPAnBL0A/YMEQ3NaUIDF4BPwBeD4BMf4T1t2+DMe0Oe195F4carnZrEsCamt/7IJR2jqMNysrtDgKG6icuERxBBjZhAVwS0UN6FQYUDajjDV8nVkuat/V/iG9Sc7Ta/KUrMN5gG54EVFB8V/EEElq3lO5+LJ1J2V9Y83cN1bkokLlogSdCgPcU9GEETafMEJ0/GHoGUdxlkX5kDau0v0w17jsXsRl8x0Dp3TWNMUJYCYAv99/PIWOKf0AAAAASUVORK5CYII=",
+    "ctaUrl": "https://www.sbicard.com/"
+  },
+  {
+    "id": "icici-celebrations",
+    "bank": "ICICI",
+    "title": "Celebrations Offers",
+    "description": "Exclusive EMI and no-cost EMI plans with additional rewards.",
+    "discount": "Extra 5%",
+    "eligibility": ["Valid KYC", "ICICI Card/Account"],
+    "expiresOn": "2025-10-31T18:29:59.000Z",
+    "logo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAnFBMVEVHcEz//////////////fv////////+/Pr77+XRopmxZV6lRDepVEzJmZT68/L//v3///69dWeXKR2SEQGcMymUIxuVHg+8fnj37+7////VgVLp0MzNlo3olV3cu7jJj4b///+wPQn////2sXvDVRnu3t3zzrfmdRbLm5fzl0r4xqLxfQr5x6LuijrxgBrWZhj4wJf////0p2z2s4LKggxgAAAANHRSTlMAAwgQGSI6Z3+9+v7505JYMNv//////////+P/i9r/jir/Rb3//4H//+Cb/6rx////0/8pUn9EpwAAAVRJREFUeAFioA5gZASURh9ZDsJAEEDHSsQxWNCy2zknwPH+dxs1j7ydWtZXFuNcUDgbDYhL5bieHwTh7ziSPWM8jtyJTlJfgwnHqmdCOV5gzHSGU6PNJBrYxJY+IqFOnc5+Qrlz2yULxIWmLFvjyl0ZbXE9W6dAuGmMbZ3VzjbGpEFC1kEm94ej7ZJwgadUlzl3Fr1oDeaKNimQBVEzMbodAdIF2Skhg/m+Qq7umYb0hJRribtcVSii2wXM9GqmiLMACAtHVijPjydoMMavVoVnvucVxofsSONpJq0Kx5uzZRWq26PE5IoYgrXMVXxUY/F4lki3BDg+8r1gBJT94/GwBsEMF0Y/s0Mk279WFp8aaMv17mJty61ViW9WL8fdGvGVdY0i79mDgoiL4r7vGT2C1exl8e3uO/tR2DY6PLKPpfE+FpXJUa2Mi2+8FZxVQt3Pf/IHeuImVV64VW8AAAAASUVORK5CYII=",
+    "ctaUrl": "https://www.icicibank.com/"
+  },
+  {
+    "id": "axis-festival",
+    "bank": "Axis Bank",
+    "title": "Axis Festival Rewards",
+    "description": "5% cashback on all online purchases above ₹2,000.",
+    "cashBack": "5%",
+    "eligibility": ["Valid KYC", "Axis Bank Credit/Debit Card"],
+    "expiresOn": "2025-12-15T18:29:59.000Z",
+    "logo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAKlBMVEX///+SAFWSAAC2barbtqq2AAC2bVW2AFW2JFXbbarbkqrb26r/26r/2//YmxF4AAAAWElEQVR4AWPAChgVoAxDEShDVBBCs4krQRjsgVCRRvUAMM0ZFLgAorlIHCKzVahCXFAAyBAUV2ASLwTqES08wKKo1MDALh7IwBBUXsBQJF7LwLBRsAJuMwAnpAxIZnrISQAAAABJRU5ErkJggg==",
+    "ctaUrl": "https://www.axisbank.com/"
+  },
+  {
+    "id": "kotak-diwali",
+    "bank": "Kotak Mahindra Bank",
+    "title": "Diwali Delight Offers",
+    "description": "Flat ₹1,000 off on select electronics with Kotak cards.",
+    "discount": "₹1,000 off",
+    "eligibility": ["Valid KYC", "Kotak Credit/Debit Card"],
+    "expiresOn": "2025-11-10T18:29:59.000Z",
+    "logo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAABOFBMVEX////i4e2jqMSCirF5hKyHka/MztymqrwsOG0AAFQAH1sPJFcQJVUAIl5jbIq3u8qytscAAEwAAEUAD0wAFUoMF0YNGUQDG0sAG1ITKGHX2eFvd5cAAEoAFlEFHU8AHFoAAFJcZZAAGlwADVV5EzOuDSKlECNrGjoAAFAAAFhqcJicmbZXLUyTEShBSH2Jl7b69PnKjp2UAA+gDyOdUF3r6+8ADFt8g6Dvx86nACCqOkoAGGHWrb6tAC7EWWhET32UkqsAAEcABkizX3EALWxJV4v27vtYW38AEUgAAEJ/d5TGusdpU3CmtdD/8/PbS1yobIL74OLUN0oAAD/AABDABiTTzOfNvuJvPGMdWqOcsNw2OmMrDTfSAA9KFz8AEEAAACdoAAV7AANTBBMIBCQbOHwpM2oxUaHPLRY2AAABnklEQVR4AbWQ04IrMRiAU43KaaZGppnatm33nLXx/m+wmbVu97sJvuQX+HMUSpVaraF+UzTDclqdTsfpDcZvysSboSBYrFarzQ55h/Ozc7mhxyMIgo1Ir92ORNOH87FYYiXs8AeCIQeHEMeF6TeniWA2qlTG4oFAMJFUp3wiQvxrZGcY8+RhGmSyuWC+QG4KDoT1LzJaZEtAluVKsPralciJz4ELkRpOpxXKGFVvNIH8inwu1XBL3ipZKZpudzpdDHuyK+H+gKIkfSQNwFBZq5WGIyiMxxNyBFPebtejvsNRM5KfqWc5FgSzkrhZx05AiEhKDkvCpzW8KLoAOc1ht9sRSwusr8lHKsKxTuA0yo0tV+tFKppyAqOEWkCGwdIIPLPZNprDdFqeGS6+zIjaQbfm2e0PgZwREGgWienXsZuhe2D89//ocDj4j08oKsrjyfvoT82QD0PPWeBwfqGvsW7eMymBd7S7LtxdXl3f3F5djsceuCPug/blZLK7uru7vBTGcEJifkHhi/Tv7++ZByQ+0OAHBdUjYaBSgL/mCSYRPfr46jMbAAAAAElFTkSuQmCC",
+    "ctaUrl": "https://www.kotak.com/"
+  },
+  {
+    "id": "yesbank-festive",
+    "bank": "YES Bank",
+    "title": "YES Festive Cashback",
+    "description": "Earn up to ₹2,000 cashback on shopping with YES Bank cards.",
+    "cashBack": "Up to ₹2,000",
+    "eligibility": ["Valid KYC", "YES Bank Card/Account"],
+    "expiresOn": "2025-12-31T18:29:59.000Z",
+    "logo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAjElEQVR4AWMYUPBewUOBAs1eBu/kPfaTrfmtvPt7EE225rcKHg1kawbi8xRo9vgPYpOtGeR0jKh4q+BZAJIA0e8VAgRwacbq9Hfy7utBkjAMUvxawcMBXTNep79R8EhANgQUv2iaMZ2OaYhnAMiJQMX3QTRMIy6nE+USdKeTZQiIT1YmAQUkOLPQGgAAheOQ3r43LkAAAAAASUVORK5CYII=",
+    "ctaUrl": "https://www.yesbank.in/"
+  },
+  {
+    "id": "bob-festive",
+    "bank": "Bank of Baroda",
+    "title": "Baroda Festive Carnival",
+    "description": "Special interest rates on personal loans during the festive season.",
+    "discount": "Reduced Interest Rates",
+    "eligibility": ["Valid KYC", "Bank of Baroda Account"],
+    "expiresOn": "2025-12-31T18:29:59.000Z",
+    "logo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAKlBMVEVHcEzzWiPxWiXyWSbyWiTzWiXzWiXwWiXoXTHeYTvfYTjiYjXZbUfnYTKKT3uBAAAADnRSTlMA/tl4sOvFlVo/MBYNIJ5jflgAAAEYSURBVCiRtZJJdoQwDEStWZ7uf92UTEN3km2ihYH3VRoKt/afMfoTY/2Ezlfg6Spt5PwQEpkRDqYKmcLx4CTygkpXtK2kN1UyL3aEbHTSx8U2k0LofpgTtyYPTLNAw0o4GdJWkL1gUDBYFVWwWEivs2KqoYrXNOFkMlsy+Us4WJU4jAxMexsC3bgXMXwJCssp3OORVctAU2jlssD2NMvbHhV2IT/MnDFsp5umBidpMRiLdXQ1fxm0MgCKYa5TONqCe/ssIiIaYhx6/CXKNvmGmcAWUsiYq6CU/MQaKZqwgDX0SBben2V2iisWQkeT1boR9/fP7mjLZthorlFWfjBcC7TNzD4yGJN/u0Zrzr0HbllWxq8b9sfxBThUCC0a4tY/AAAAAElFTkSuQmCC",
+    "ctaUrl": "https://www.bankofbaroda.in/"
+  },
+  {
+    "id": "pnb-festive",
+    "bank": "Punjab National Bank",
+    "title": "PNB Festive Savings",
+    "description": "Get extra reward points on every transaction during the festive period.",
+    "discount": "Extra Reward Points",
+    "eligibility": ["Valid KYC", "PNB Card/Account"],
+    "expiresOn": "2025-12-31T18:29:59.000Z",
+    "logo": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzg3LTc3NzU1Nzc0Nzc3NzE1Mv/AABEIABwAHAMBEQACEQEDEQH/xAAaAAABBQEAAAAAAAAAAAAAAAAGAQIEBQcA/8QAKBAAAgEEAAUEAgMAAAAAAAAAAQMCAAQFEQYhMXGREhMyQRRhByIj/8QAGgEAAgMBAQAAAAAAAAAAAAAAAwUABAYBAv/EACURAAICAgEDAwUAAAAAAAAAAAECAAMEETEFElEhQWEGEyKBsf/aAAwDAQACEQMRAD8AF8Hh7jNXDUWzFQmtfr/0JG+evoful+bm14aB7ASCdek3NlgrGzI9rj7y89z8W1c72x/f24E+mj25FNOvuMBvjZnpmC8mT8Hw+/MJu2KctX4+txmDuR0fHSqmb1GvEZFYE93iDstFZAI5lODypgfSF7YTfx62Cs9OM5AFtvKMd/ZBideAfFJPqBC2GCPYj+EQGSNpLfFZa24ajc43KrYmYfJi2CGw2J6EeKoZeFZ1MpkY5BGgCN8GBsU26ZfEn8OKbJOUyLElEb5hmtchoiIB5nvuqfUnVXpx1buKDRPz4/UHaw/FQd6mZD4jtW3bmMxHrZNTIsVOUJwO4yidEGvLKGUqw2DBfEJ7Xjq+WoQurVNxOPRm/QT3HMeNUit+n6GbdbFR45ldsdSfQy+4b4iZlrfIyyE7ZIWB7cQfSdEHfU8/qlfUelrivUKQTvn38eBBW1CvXbM3j8R2rZtzGQjpDVcgolSSdoHqKk6Ih5Guybn/2Q==",
+    "ctaUrl": "https://www.pnbindia.in/"
+  }
+]
